@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bella Vida — Meat Experience · Steakhouse a Genova</title>
+<meta name="description" content="Bella Vida, steakhouse di carne premium con vista mare a Genova. Wagyu giapponese, Black Angus e show cooking al tavolo. Menu degustazione su Corso Italia." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --black:#0b0907;--deep:#100d09;--card:#17120b;--card2:#1d1810;
+  --gold:#c6a553;--goldl:#e6cd8c;--goldd:#7e6630;
+  --cream:#f3ede0;--creamd:#b9b0a0;--muted:#827a6c;--white:#fbf8f2;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--black);color:var(--cream);font-family:'Jost',sans-serif;font-weight:300;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+::selection{background:var(--gold);color:var(--black);}
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:0 56px;height:88px;transition:background .45s,height .45s;}
+nav.s{background:rgba(11,9,7,.94);backdrop-filter:blur(14px);height:72px;border-bottom:1px solid rgba(198,165,83,.14);}
+.nlogo{display:flex;align-items:baseline;gap:10px;text-decoration:none;}
+.nlogo .m{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;}
+.nlogo .s2{font-size:.5rem;letter-spacing:.36em;text-transform:uppercase;color:var(--muted);}
+.nlinks{display:flex;gap:38px;list-style:none;}
+.nlinks a{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--creamd);text-decoration:none;transition:color .25s;position:relative;padding:4px 0;}
+.nlinks a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .3s;}
+.nlinks a:hover{color:var(--gold);}
+.nlinks a:hover::after{width:100%;}
+.ncta{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:12px 26px;text-decoration:none;transition:background .25s,transform .25s;}
+.ncta:hover{background:var(--goldl);transform:translateY(-2px);}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;}
+.hbg span{display:block;width:26px;height:1.5px;background:var(--gold);}
+/* HERO */
+.hero{position:relative;height:100vh;min-height:720px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.hbg2{position:absolute;inset:0;background:url('https://static.wixstatic.com/media/b53d1e_0db22a27a6e846598de4d3f237ef68f6~mv2.jpg') center/cover no-repeat;transform:scale(1.08);animation:zoom 22s ease-out forwards;}
+@keyframes zoom{to{transform:scale(1);}}
+.hveil{position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 70% 90% at 50% 60%,rgba(122,24,24,.18) 0%,transparent 65%),linear-gradient(180deg,rgba(11,9,7,.55) 0%,rgba(11,9,7,.4) 35%,rgba(11,9,7,.78) 75%,rgba(11,9,7,.99) 100%);}
+.hc{position:relative;z-index:2;text-align:center;max-width:980px;padding:0 28px;}
+.heyebrow{display:inline-flex;align-items:center;gap:16px;font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin-bottom:30px;animation:fu 1s .3s both;}
+.heyebrow::before,.heyebrow::after{content:"";width:34px;height:1px;background:var(--goldd);}
+.htitle{font-family:'Cormorant Garamond',serif;font-size:clamp(3.4rem,9vw,8rem);font-weight:300;line-height:.95;color:var(--white);animation:fu 1s .5s both;}
+.htitle em{font-style:italic;color:var(--goldl);}
+.hsub{font-family:'Cormorant Garamond',serif;font-size:clamp(1.05rem,2.4vw,1.5rem);font-weight:300;font-style:italic;color:var(--creamd);margin:18px 0 50px;animation:fu 1s .7s both;}
+.hact{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;animation:fu 1s .9s both;}
+.hscroll{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;animation:fu 1s 1.2s both;}
+.hscroll span{font-size:.55rem;letter-spacing:.32em;text-transform:uppercase;color:var(--goldd);}
+.sline{width:1px;height:54px;background:linear-gradient(to bottom,var(--goldd),transparent);animation:sp 2.2s ease-in-out infinite;}
+@keyframes sp{0%,100%{opacity:.35;}50%{opacity:1;}}
+@keyframes fu{from{opacity:0;transform:translateY(34px);}to{opacity:1;transform:translateY(0);}}
+/* BUTTONS */
+.bp{font-size:.64rem;letter-spacing:.28em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:17px 42px;text-decoration:none;display:inline-block;transition:background .25s,transform .25s,box-shadow .25s;}
+.bp:hover{background:var(--goldl);transform:translateY(-3px);box-shadow:0 14px 38px rgba(198,165,83,.22);}
+.bg{font-size:.64rem;letter-spacing:.28em;text-transform:uppercase;color:var(--cream);border:1px solid rgba(243,237,224,.38);padding:17px 42px;text-decoration:none;display:inline-block;transition:border-color .25s,color .25s,transform .25s;}
+.bg:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px);}
+/* SHARED */
+.wrap{max-width:1320px;margin:0 auto;padding:0 56px;}
+.ey{display:inline-flex;align-items:center;gap:14px;font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);}
+.ey::before{content:"";width:30px;height:1px;background:var(--goldd);}
+.st{font-family:'Cormorant Garamond',serif;font-size:clamp(2.1rem,4.4vw,3.6rem);font-weight:300;line-height:1.12;color:var(--white);}
+.st em{font-style:italic;color:var(--goldl);}
+.tx{font-size:.86rem;line-height:1.95;color:var(--creamd);}
+.orn{display:flex;align-items:center;gap:22px;max-width:1320px;margin:0 auto;padding:96px 56px 70px;}
+.orn .l{flex:1;height:1px;background:rgba(198,165,83,.2);}
+.orn .g{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--goldd);letter-spacing:.4em;}
+/* PHILOSOPHY */
+.philo-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:90px;align-items:center;padding:30px 0 30px;}
+.pv{position:relative;}
+.pi{width:100%;aspect-ratio:4/5;object-fit:cover;filter:brightness(.92) contrast(1.06);}
+.pi2{position:absolute;width:46%;aspect-ratio:1/1;object-fit:cover;bottom:-46px;right:-46px;border:8px solid var(--black);filter:brightness(.9) contrast(1.06);}
+.pbadge{position:absolute;top:-32px;left:-32px;width:128px;height:128px;border-radius:50%;background:var(--black);border:1px solid var(--goldd);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.pbadge .stars{color:var(--gold);font-size:.7rem;letter-spacing:3px;}
+.pbadge .txt{font-size:.5rem;letter-spacing:.18em;text-transform:uppercase;color:var(--creamd);margin-top:7px;line-height:1.5;}
+.psig{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:var(--goldl);margin-top:34px;}
+/* MENUS */
+.menus{background:var(--deep);padding:104px 0;}
+.mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.mcard{background:var(--card);border:1px solid rgba(198,165,83,.14);padding:46px 36px 40px;position:relative;display:flex;flex-direction:column;transition:transform .4s,border-color .4s,background .4s;}
+.mcard:hover{transform:translateY(-8px);border-color:rgba(198,165,83,.4);background:var(--card2);}
+.mcard.ft{border-color:var(--goldd);}
+.mflag{position:absolute;top:-1px;right:24px;background:var(--gold);color:var(--black);font-size:.52rem;letter-spacing:.22em;text-transform:uppercase;padding:7px 14px;}
+.mname{font-family:'Cormorant Garamond',serif;font-size:1.85rem;font-weight:400;color:var(--white);}
+.mtag{font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:6px;}
+.mprice{font-family:'Cormorant Garamond',serif;font-size:3.4rem;font-weight:300;color:var(--goldl);margin:24px 0 4px;line-height:1;}
+.mprice span{font-size:1.3rem;color:var(--goldd);}
+.mrule{height:1px;background:rgba(198,165,83,.16);margin:24px 0;}
+.mlist{list-style:none;flex:1;}
+.mlist li{font-size:.79rem;color:var(--creamd);line-height:1.6;padding:8px 0 8px 20px;position:relative;}
+.mlist li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:6px;background:var(--goldd);transform:rotate(45deg);}
+.mnote{font-size:.7rem;font-style:italic;color:var(--muted);margin-top:18px;font-family:'Cormorant Garamond',serif;}
+.mbtn{margin-top:30px;text-align:center;font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;text-decoration:none;padding:14px;border:1px solid var(--goldd);color:var(--gold);display:block;transition:background .25s,color .25s;}
+.mbtn:hover,.mbtn.on{background:var(--gold);color:var(--black);border-color:var(--gold);}
+/* CUTS */
+.cuts{padding:104px 0;}
+.cuts-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:58px;}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.cut{position:relative;overflow:hidden;cursor:pointer;aspect-ratio:4/5;}
+.cimg{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s;filter:brightness(.78) saturate(.95);}
+.cut:hover .cimg{transform:scale(1.08);filter:brightness(.45) saturate(.8);}
+.cgrad{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,9,7,.96) 0%,rgba(11,9,7,.25) 52%,transparent 100%);}
+.cbody{position:absolute;left:0;right:0;bottom:0;padding:32px 28px;}
+.cno{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--goldd);}
+.cname{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;color:var(--white);line-height:1.18;margin:4px 0 0;}
+.cdesc{font-size:.74rem;line-height:1.7;color:var(--creamd);max-height:0;overflow:hidden;opacity:0;transition:max-height .5s,opacity .4s,margin .4s;}
+.cut:hover .cdesc{max-height:200px;opacity:1;margin-top:12px;}
+.cmeta{display:inline-block;margin-top:10px;font-size:.55rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);}
+/* WAGYU */
+.wagyu{display:grid;grid-template-columns:1fr 1fr;min-height:620px;}
+.wph{background:url('https://static.wixstatic.com/media/b53d1e_f779bbfa551341b4aa05ee2e77c1fbca~mv2.jpg') center/cover no-repeat;position:relative;}
+.wph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--black) 100%);}
+.wtx{background:var(--black);display:flex;flex-direction:column;justify-content:center;padding:90px 80px;}
+.wgrade{display:flex;gap:10px;margin:26px 0 30px;}
+.wgrade span{font-family:'Cormorant Garamond',serif;font-size:.9rem;color:var(--gold);border:1px solid var(--goldd);padding:8px 14px;letter-spacing:.1em;}
+.wgrade span.on{background:var(--gold);color:var(--black);}
+.wquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.5rem,3vw,2.3rem);font-weight:300;color:var(--white);line-height:1.4;margin-bottom:18px;}
+.wquote em{color:var(--goldl);}
+/* PLACE */
+.place{padding:104px 0;}
+.pgrid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center;}
+.pgal{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;height:560px;}
+.pgal img{width:100%;height:100%;object-fit:cover;filter:brightness(.88) contrast(1.05);}
+.pgal img:first-child{grid-row:1/3;}
+.irow{display:flex;gap:18px;padding:24px 0;border-bottom:1px solid rgba(198,165,83,.12);}
+.irow:last-of-type{border-bottom:none;}
+.iicon{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold);min-width:34px;}
+.ik{font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;}
+.iv{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);line-height:1.55;}
+.iv a{color:inherit;text-decoration:none;}
+.iv a:hover{color:var(--gold);}
+/* REVIEWS */
+.reviews{background:var(--deep);padding:104px 0;}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.rev{background:var(--card);border:1px solid rgba(198,165,83,.13);padding:42px 34px;}
+.rstars{color:var(--gold);font-size:.85rem;letter-spacing:3px;margin-bottom:22px;}
+.rq{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.12rem;color:var(--cream);line-height:1.62;margin-bottom:26px;}
+.rby{display:flex;align-items:center;gap:12px;}
+.rav{width:40px;height:40px;border-radius:50%;background:var(--goldd);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;color:var(--black);font-size:1.1rem;}
+.rname{font-size:.74rem;color:var(--cream);}
+.rsrc{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:2px;}
+/* CTA */
+.cta{position:relative;overflow:hidden;padding:120px 56px;text-align:center;}
+.ctabg{position:absolute;inset:0;background:url('https://static.wixstatic.com/media/b53d1e_b1d515049a40493fbb641cca8c40bb7e~mv2.jpg') center/cover no-repeat;filter:brightness(.3) saturate(.8);}
+.ctain{position:relative;z-index:1;max-width:680px;margin:0 auto;}
+/* FOOTER */
+footer{background:var(--black);border-top:1px solid rgba(198,165,83,.14);padding:72px 0 34px;}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:56px;margin-bottom:60px;}
+.fbrand{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:500;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;}
+.fdesc{font-size:.78rem;line-height:1.85;color:var(--creamd);max-width:310px;margin-bottom:26px;}
+.fsoc{display:flex;gap:12px;}
+.fsoc a{width:40px;height:40px;border:1px solid rgba(198,165,83,.24);display:flex;align-items:center;justify-content:center;color:var(--goldd);text-decoration:none;font-size:.66rem;transition:border-color .25s,color .25s,background .25s;}
+.fsoc a:hover{border-color:var(--gold);color:var(--black);background:var(--gold);}
+.fct{font-size:.6rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:22px;}
+.flinks{list-style:none;}
+.flinks li{margin-bottom:11px;}
+.flinks a{font-size:.78rem;color:var(--creamd);text-decoration:none;transition:color .2s;}
+.flinks a:hover{color:var(--gold);}
+.fbot{display:flex;justify-content:space-between;align-items:center;padding-top:32px;border-top:1px solid rgba(198,165,83,.1);flex-wrap:wrap;gap:12px;}
+.fleg{font-size:.62rem;color:var(--muted);}
+.fleg a{color:inherit;text-decoration:none;}
+.fleg a:hover{color:var(--goldd);}
+/* MOBILE */
+.mm{display:none;position:fixed;inset:0;z-index:199;background:rgba(11,9,7,.99);flex-direction:column;align-items:center;justify-content:center;gap:30px;}
+.mm.open{display:flex;}
+.mm a{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--cream);text-decoration:none;letter-spacing:.08em;transition:color .2s;}
+.mm a:hover{color:var(--gold);}
+.mclose{position:absolute;top:30px;right:32px;background:none;border:none;color:var(--gold);font-size:1.9rem;cursor:pointer;}
+/* REVEAL */
+.r{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform .9s ease;}
+.r.v{opacity:1;transform:translateY(0);}
+.d1{transition-delay:.1s;}.d2{transition-delay:.2s;}.d3{transition-delay:.3s;}.d4{transition-delay:.4s;}.d5{transition-delay:.5s;}
+/* RESPONSIVE */
+@media(max-width:1024px){
+  nav,.cta{padding-left:28px;padding-right:28px;}
+  .wrap{padding:0 28px;}
+  .orn{padding:64px 28px 48px;}
+  .nlinks{display:none;}.hbg{display:flex;}
+  .philo-grid,.pgrid{grid-template-columns:1fr;gap:54px;}
+  .pi2{position:static;width:100%;margin-top:6px;border:none;}
+  .pbadge{top:-22px;left:-12px;width:104px;height:104px;}
+  .mcards,.cgrid,.rgrid{grid-template-columns:1fr 1fr;}
+  .wagyu{grid-template-columns:1fr;}
+  .wph{min-height:340px;}
+  .wph::after{background:linear-gradient(180deg,transparent 55%,var(--black) 100%);}
+  .wtx{padding:60px 32px;}
+  .fgrid{grid-template-columns:1fr 1fr;gap:40px;}
+  .pgal{height:420px;}
+}
+@media(max-width:640px){
+  .mcards,.cgrid,.rgrid,.fgrid{grid-template-columns:1fr;}
+  .pgal{grid-template-columns:1fr;grid-template-rows:none;height:auto;}
+  .pgal img{height:200px;}
+  .pgal img:first-child{grid-row:auto;height:260px;}
+  .hact{flex-direction:column;}
+  .bp,.bg{width:100%;text-align:center;}
+  .fbot{flex-direction:column;align-items:flex-start;}
+  .cdesc{max-height:200px;opacity:1;margin-top:12px;}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#top" class="nlogo"><span class="m">Bella Vida</span><span class="s2">Genova</span></a>
+  <ul class="nlinks">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#cuts">I Tagli</a></li>
+    <li><a href="#wagyu">Wagyu</a></li>
+    <li><a href="#place">Location</a></li>
+    <li><a href="#reviews">Recensioni</a></li>
+  </ul>
+  <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="ncta">Prenota</a>
+  <div class="hbg" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mm" id="mm">
+  <button class="mclose" onclick="toggleMenu()">✕</button>
+  <a href="#menu" onclick="toggleMenu()">Menu</a>
+  <a href="#cuts" onclick="toggleMenu()">I Tagli</a>
+  <a href="#wagyu" onclick="toggleMenu()">Wagyu</a>
+  <a href="#place" onclick="toggleMenu()">Location</a>
+  <a href="#reviews" onclick="toggleMenu()">Recensioni</a>
+  <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="bp" style="font-size:.64rem" onclick="toggleMenu()">Prenota un tavolo</a>
+</div>
+
+<section class="hero" id="top">
+  <div class="hbg2"></div>
+  <div class="hveil"></div>
+  <div class="hc">
+    <span class="heyebrow">Steakhouse · Corso Italia · Genova</span>
+    <h1 class="htitle">Bella <em>Vida</em><br>Meat Experience</h1>
+    <p class="hsub">Wagyu giapponese, Black Angus e show cooking al tavolo, con vista mare</p>
+    <div class="hact">
+      <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="bp">Prenota il tuo tavolo</a>
+      <a href="#menu" class="bg">Scopri i menu</a>
+    </div>
+  </div>
+  <div class="hscroll"><span>Scopri</span><div class="sline"></div></div>
+</section>
+
+<div class="orn"><div class="l"></div><span class="g">✦</span><div class="l"></div></div>
+
+<!-- PHILOSOPHY -->
+<section>
+  <div class="wrap">
+    <div class="philo-grid">
+      <div class="pv r">
+        <div class="pbadge"><span class="stars">★★★★★</span><span class="txt">Certificate of<br>Excellence</span></div>
+        <img class="pi" src="https://static.wixstatic.com/media/b53d1e_5893fd90cb6f45f8a63350fba0581b5c~mv2.jpg" alt="Dehor Bella Vida Genova vista mare" />
+        <img class="pi2" src="https://static.wixstatic.com/media/b53d1e_1507da9b66894922bbd7a4992fa4d79b~mv2.jpg" alt="Calici di vino Bella Vida" />
+      </div>
+      <div class="r d2">
+        <span class="ey" style="margin-bottom:18px">Il Ristorante</span>
+        <h2 class="st">Dove la carne<br>diventa <em>esperienza</em></h2>
+        <p class="tx" style="margin-top:22px">Affacciato sul mare di Corso Italia, Bella Vida è una steakhouse contemporanea dove ogni cena è un viaggio. Menu degustazione di carne selezionata tra le migliori al mondo — Europa, Giappone, Argentina, Nuova Zelanda, Brasile — cucinata espressa al vostro tavolo.</p>
+        <p class="tx" style="margin-top:16px">Tecnica di cottura, materia prima e atmosfera si fondono in un'esperienza autentica e distintiva. Un dehor vista mare ad Albaro, un servizio esclusivo.</p>
+        <p class="psig">— Bella Vida, Meat Experience</p>
+        <a href="#menu" class="bg" style="margin-top:30px">Esplora i menu degustazione</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="orn"><div class="l"></div><span class="g">✦</span><div class="l"></div></div>
+
+<!-- TASTING MENUS -->
+<section class="menus" id="menu">
+  <div class="wrap">
+    <div style="text-align:center;max-width:640px;margin:0 auto 64px" class="r">
+      <span class="ey" style="margin-bottom:14px">Menu Degustazione</span>
+      <h2 class="st">Tre percorsi, <em>un'unica passione</em></h2>
+      <p class="tx" style="margin-top:18px">Ogni menu è pensato per offrire un'esperienza calibrata su gusti e desideri diversi, con selezione di alta qualità e servizio esclusivo al tavolo.</p>
+    </div>
+    <div class="mcards">
+      <div class="mcard r d1">
+        <div class="mname">Classic</div>
+        <div class="mtag">Tagli allo Spiedo</div>
+        <div class="mprice">40<span>€</span></div>
+        <div class="mrule"></div>
+        <ul class="mlist">
+          <li>Picanha</li><li>Controfiletto al tartufo bianco</li>
+          <li>Maialino in salsa BBQ</li><li>Pollo alla paprika · Asado al teriyaki</li>
+          <li>Entrecôte Angus · Coppa al rosmarino</li>
+          <li>Salsiccia al rosmarino</li><li>Petto d'anatra all'arancia · Ananas caramellato</li>
+        </ul>
+        <p class="mnote">Antipasti serviti al tavolo inclusi.</p>
+        <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="mbtn">Prenota</a>
+      </div>
+      <div class="mcard ft r d2">
+        <div class="mflag">Il più scelto</div>
+        <div class="mname">Experience</div>
+        <div class="mtag">Show Cooking Teppanyaki</div>
+        <div class="mprice">50<span>€</span></div>
+        <div class="mrule"></div>
+        <ul class="mlist">
+          <li>Tutti i tagli del menu Classic</li>
+          <li>Angus Nuova Zelanda</li>
+          <li>Angus Uruguay</li>
+          <li>Cotture al tavolo in stile Teppanyaki</li>
+          <li>Un viaggio tra Europa, Giappone e Sud America</li>
+        </ul>
+        <p class="mnote">Antipasti al tavolo inclusi · show cooking dal vivo.</p>
+        <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="mbtn on">Prenota</a>
+      </div>
+      <div class="mcard r d3">
+        <div class="mname">Beef</div>
+        <div class="mtag">Solo Manzo Premium</div>
+        <div class="mprice">60<span>€</span></div>
+        <div class="mrule"></div>
+        <ul class="mlist">
+          <li>Picanha di scottona grass-fed</li>
+          <li>Controfiletto di scottona grain-fed</li>
+          <li>Controfiletto Nuova Zelanda</li>
+          <li>Reibey Angus Aberdeen</li>
+          <li>Reibey Wagyu giapponese</li>
+        </ul>
+        <p class="mnote">Per i palati più esigenti · cottura espressa al tavolo.</p>
+        <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="mbtn">Prenota</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUTS -->
+<section class="cuts" id="cuts">
+  <div class="wrap">
+    <div class="cuts-head r">
+      <div><span class="ey" style="margin-bottom:10px">La Selezione</span><h2 class="st">I tagli <em>signature</em></h2></div>
+      <p class="tx" style="max-width:320px">Alcuni davvero introvabili. Cucinati in modo esclusivo — passa il cursore per scoprirli.</p>
+    </div>
+    <div class="cgrid">
+      <div class="cut r d1">
+        <div class="cimg" style="background-image:url('https://static.wixstatic.com/media/b53d1e_53bf4bad85464c78a6d58fc3a50c70b8~mv2.jpg')"></div>
+        <div class="cgrad"></div>
+        <div class="cbody">
+          <span class="cno">i.</span>
+          <h3 class="cname">Wagyu Giapponese</h3>
+          <p class="cdesc">Reibey o controfiletto, marezzatura A3–A5. La migliore carne al mondo, show cooking Teppanyaki direttamente al vostro tavolo.</p>
+          <span class="cmeta">Premium · Show Cooking</span>
+        </div>
+      </div>
+      <div class="cut r d2">
+        <div class="cimg" style="background-image:url('https://static.wixstatic.com/media/d4cdd2_87024279be844aa2857c14f12dee3e24~mv2.jpg')"></div>
+        <div class="cgrad"></div>
+        <div class="cbody">
+          <span class="cno">ii.</span>
+          <h3 class="cname">Angus Nuova Zelanda</h3>
+          <p class="cdesc">Controfiletto dal sapore ferroso e poi dolciastro, cotto e servito direttamente al tavolo con il carrello Teppanyaki.</p>
+          <span class="cmeta">Teppanyaki</span>
+        </div>
+      </div>
+      <div class="cut r d3">
+        <div class="cimg" style="background-image:url('https://static.wixstatic.com/media/d4cdd2_ce0db9840f584201be077187f946b2a5~mv2.jpg')"></div>
+        <div class="cgrad"></div>
+        <div class="cbody">
+          <span class="cno">iii.</span>
+          <h3 class="cname">Controfiletto al Tartufo Bianco</h3>
+          <p class="cdesc">Taglio rosso pregiato tra le costole, allo spiedo rifinito con olio, sale e crema al tartufo bianco d'eccellenza.</p>
+          <span class="cmeta">Allo Spiedo</span>
+        </div>
+      </div>
+      <div class="cut r d1">
+        <div class="cimg" style="background-image:url('https://static.wixstatic.com/media/b53d1e_6d2d9ebcbab34989866ec5dfaea08a72~mv2.jpg')"></div>
+        <div class="cgrad"></div>
+        <div class="cbody">
+          <span class="cno">iv.</span>
+          <h3 class="cname">Picanha Angus al Sale Grosso</h3>
+          <p class="cdesc">Il codone Angus, il più amato dagli intenditori: si scioglie in bocca, cottura allo spiedo con sale grosso a piacere.</p>
+          <span class="cmeta">Allo Spiedo</span>
+        </div>
+      </div>
+      <div class="cut r d2">
+        <div class="cimg" style="background-image:url('https://static.wixstatic.com/media/b53d1e_20f892b061f549589d3cdb8ce4f51fb9~mv2.jpg')"></div>
+        <div class="cgrad"></div>
+        <div class="cbody">
+          <span class="cno">v.</span>
+          <h3 class="cname">Entrecôte Angus al Sale Rosa</h3>
+          <p class="cdesc">Il taglio "DOCG" di Bella Vida: tagli scelti perpendicolari ai muscoli per la massima tenerezza, sale rosa e olio naturale.</p>
+          <span class="cmeta">Allo Spiedo</span>
+        </div>
+      </div>
+      <div class="cut r d3">
+        <div class="cimg" style="background-image:url('https://static.wixstatic.com/media/b53d1e_a2bbfd0fe2d44b398e3f1c3da5552bb8~mv2.jpg')"></div>
+        <div class="cgrad"></div>
+        <div class="cbody">
+          <span class="cno">vi.</span>
+          <h3 class="cname">Anatra in Confettura d'Arancia</h3>
+          <p class="cdesc">Petto d'anatra succulento bilanciato dalla confettura d'arancia della casa: un equilibrio di sapori definitivo.</p>
+          <span class="cmeta">Allo Spiedo</span>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:50px" class="r">
+      <a href="https://www.ristorantebellavida.com/menu" class="bg">Vedi tutti i tagli</a>
+    </div>
+  </div>
+</section>
+
+<!-- WAGYU -->
+<section class="wagyu" id="wagyu">
+  <div class="wph"></div>
+  <div class="wtx">
+    <span class="ey r" style="margin-bottom:6px">Il Re della Carne</span>
+    <h2 class="st r d1" style="margin-top:6px">Wagyu <em>Kuroge Washu</em></h2>
+    <div class="wgrade r d2"><span>A1</span><span>A2</span><span>A3</span><span class="on">A4</span><span class="on">A5</span></div>
+    <p class="wquote r d3">"Una <em>marezzatura</em> che si scioglie in bocca, un gusto dolce e intenso. Un vero capolavoro dell'arte gastronomica."</p>
+    <p class="tx r d4" style="max-width:480px">Il nostro Wagyu è bovino "Japanese Black" allevato nella prefettura di Kagoshima, in piccole fattorie, nutrito solo con alimenti naturali senza ormoni né antibiotici. Riconosciuto mondialmente come la migliore carne rossa.</p>
+    <a href="https://www.ristorantebellavida.com/wagyu" class="bp r d5" style="margin-top:34px;align-self:flex-start">Scopri la selezione Wagyu</a>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="place" id="place">
+  <div class="wrap">
+    <div class="pgrid">
+      <div class="pgal r">
+        <img src="https://static.wixstatic.com/media/b53d1e_5893fd90cb6f45f8a63350fba0581b5c~mv2.jpg" alt="Dehor Bella Vida Corso Italia" />
+        <img src="https://static.wixstatic.com/media/d4cdd2_7971f821320748f095152b7955603c12~mv2.jpg" alt="Antipasti al tavolo" />
+        <img src="https://static.wixstatic.com/media/b53d1e_01bf406b13d74081a120b2214765af19~mv2.jpg" alt="Coppa al barbecue" />
+      </div>
+      <div class="r d2">
+        <span class="ey" style="margin-bottom:18px">Vieni a Trovarci</span>
+        <h2 class="st">Cena con <em>vista mare</em><br>su Corso Italia</h2>
+        <p class="tx" style="margin-top:18px;margin-bottom:8px">Il nostro dehor ad Albaro è attrezzato per cenare all'aperto in un ambiente accogliente ed esclusivo, a due passi dal mare di Genova.</p>
+        <div class="irow">
+          <span class="iicon">⌖</span>
+          <div><div class="ik">Indirizzo</div><div class="iv">Corso Italia 32R — 16145 Genova (GE)</div></div>
+        </div>
+        <div class="irow">
+          <span class="iicon">☾</span>
+          <div><div class="ik">Orari</div><div class="iv">Dom–Ven: 19:30 – 23:00<br>Sabato: 19:00 – 23:00</div></div>
+        </div>
+        <div class="irow">
+          <span class="iicon">✆</span>
+          <div><div class="ik">Contatti</div><div class="iv"><a href="tel:+393295363750">329 5363750</a><br><a href="mailto:info@ristorantebellavida.it" style="color:var(--gold)">info@ristorantebellavida.it</a></div></div>
+        </div>
+        <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="bp" style="margin-top:28px">Prenota un tavolo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:58px" class="r">
+      <span class="ey" style="margin-bottom:14px">Cosa Dicono i Clienti</span>
+      <h2 class="st">La parola agli <em>ospiti</em></h2>
+    </div>
+    <div class="rgrid">
+      <div class="rev r d1">
+        <div class="rstars">★★★★★</div>
+        <p class="rq">"Esperienza indimenticabile. Il Wagyu cotto al tavolo è semplicemente straordinario — ambiente elegante, servizio impeccabile."</p>
+        <div class="rby"><div class="rav">M</div><div><div class="rname">Marco R.</div><div class="rsrc">Google Review</div></div></div>
+      </div>
+      <div class="rev r d2">
+        <div class="rstars">★★★★★</div>
+        <p class="rq">"Il miglior ristorante di carne di Genova. La vista mare è un plus, ma è la qualità delle carni a fare davvero la differenza."</p>
+        <div class="rby"><div class="rav">G</div><div><div class="rname">Giulia F.</div><div class="rsrc">TripAdvisor</div></div></div>
+      </div>
+      <div class="rev r d3">
+        <div class="rstars">★★★★★</div>
+        <p class="rq">"Lo show cooking al tavolo è uno spettacolo. Il Black Angus era perfetto. Torneremo per ogni occasione speciale."</p>
+        <div class="rby"><div class="rav">A</div><div><div class="rname">Andrea M.</div><div class="rsrc">Google Review</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<section class="cta">
+  <div class="ctabg"></div>
+  <div class="ctain r">
+    <span class="ey" style="margin:0 auto;margin-bottom:14px">Prenota la tua serata</span>
+    <h2 class="st" style="margin-bottom:14px">Il tuo tavolo ti <em>aspetta</em></h2>
+    <p class="tx" style="margin-bottom:34px">Prenota in pochi secondi e vivi la Bella Vida Meat Experience.</p>
+    <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="bp">Prenota ora</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fbrand">Bella Vida</div>
+        <p class="fdesc">Steakhouse di carne premium con vista mare a Genova. Wagyu giapponese, Black Angus e show cooking al tavolo su Corso Italia.</p>
+        <div class="fsoc">
+          <a href="https://www.instagram.com/bella_vida_ristorante/" target="_blank">IG</a>
+          <a href="https://www.facebook.com/bellavidagenova/" target="_blank">FB</a>
+          <a href="https://www.youtube.com/@bellavidaristorantebrasili8422/videos" target="_blank">YT</a>
+          <a href="https://www.tripadvisor.it/Restaurant_Review-g187823-d6163247" target="_blank">TA</a>
+        </div>
+      </div>
+      <div>
+        <div class="fct">Menu</div>
+        <ul class="flinks">
+          <li><a href="https://www.ristorantebellavida.com/menu">Menu Degustazione</a></li>
+          <li><a href="https://www.ristorantebellavida.com/wagyu">Wagyu</a></li>
+          <li><a href="https://www.ristorantebellavida.com/black-angus">Black Angus</a></li>
+          <li><a href="https://www.ristorantebellavida.com/antipasti-e-dolci">Antipasti & Dolci</a></li>
+          <li><a href="https://www.ristorantebellavida.com/cantina">Cantina</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="fct">Ristorante</div>
+        <ul class="flinks">
+          <li><a href="https://www.ristorantebellavida.com/location">Location</a></li>
+          <li><a href="https://www.ristorantebellavida.com/eventi">Eventi</a></li>
+          <li><a href="https://www.ristorantebellavida.com/cene-aziendali">Cene Aziendali</a></li>
+          <li><a href="https://www.ristorantebellavida.com/promozioni">Promozioni</a></li>
+          <li><a href="https://www.ristorantebellavida.com/contatti">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="fct">Prenota</div>
+        <p class="fdesc" style="margin-bottom:20px">Corso Italia 32R, 16145 Genova<br>Dom–Ven 19:30–23:00 · Sab 19:00–23:00<br><a href="tel:+393295363750" style="color:var(--gold);text-decoration:none">329 5363750</a></p>
+        <a href="https://bellavida.ibookrestaurant.com/we" target="_blank" class="bp" style="font-size:.58rem;padding:13px 28px">Prenota ora</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <p class="fleg">© 2025 Brazitalo SAS — Corso Italia 32R, 16145 Genova (GE) — P.IVA 01581160197</p>
+      <p class="fleg">
+        <a href="https://www.ristorantebellavida.com/allergeni">Allergeni</a> ·
+        <a href="https://www.ristorantebellavida.com/privacy">Privacy</a> ·
+        <a href="https://www.ristorantebellavida.com/copia-di-privacy">Cookie Policy</a> ·
+        <a href="https://www.ristorantebellavida.com/info-legali">Legal</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('s',window.scrollY>50));
+function toggleMenu(){document.getElementById('mm').classList.toggle('open');}
+const io=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target);}});
+},{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('.r').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
